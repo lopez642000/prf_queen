@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LaShaun's Insurance Landing Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background-color: #253f61;
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+    .container {
+      max-width: 700px;
+      margin: 30px auto;
+      background-color: #fff;
+      padding: 25px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    iframe {
+      width: 100%;
+      height: 700px;
+      border: none;
+    }
+    form {
+      margin-top: 30px;
+    }
+    label {
+      display: block;
+      margin-bottom: 5px;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input, select, textarea, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      box-sizing: border-box;
+    }
+    button {
+      background-color: #253f61;
+      color: white;
+      border: none;
+      margin-top: 20px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #1a2d47;
+    }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      padding: 20px;
+      background-color: #eee;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Secure Your Coverage in Minutes</h1>
+    <p>LaShaun • Business Insurance Specialist</p>
+  </header>
+
+  <div class="container">
+    <iframe src="https://app.thimble.com/home?brokerid=PKPJW37B4&widget_source=embed" allow="geolocation *;"></iframe>
+
+    <form action="https://formspree.io/f/mpqwegra" method="POST">
+      <h2>Need Something Else?</h2>
+      <label for="fullname">Full Name</label>
+      <input type="text" name="fullname" id="fullname" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" name="email" id="email" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" name="phone" id="phone" required>
+
+      <label for="coverage">What type of coverage are you looking for?</label>
+      <select name="coverage" id="coverage" required>
+        <option value="">-- Please select one --</option>
+        <option value="Auto Insurance">Auto Insurance</option>
+        <option value="Home Insurance">Home Insurance</option>
+        <option value="Life Insurance">Life Insurance</option>
+        <option value="Medicare">Medicare</option>
+        <option value="Doctors and Nurses (Professional Liability)">Doctors and Nurses (Professional Liability)</option>
+        <option value="Errors & Omissions (E&O)">Errors & Omissions (E&O)</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label for="message">Additional Details (Optional)</label>
+      <textarea name="message" id="message" rows="4"></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>Contact: lashaunyouragent@gmail.com | 561-769-0342</p>
+  </footer>
+</body>
+</html>
+
